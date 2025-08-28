@@ -1,7 +1,7 @@
 import { eventosMapa } from './eventosMapa.js'
 import { eventosUI } from './eventosUI.js'
 //Token de la api de mapbox
-mapboxgl.accessToken = 'pk.eyJ1Ijoia2lkYXJpcGciLCJhIjoiY21iZXc0c2p2MHVtMjJrcW4zbnl6Mm1zMCJ9.5dSiaF_g0QgLM9fD9DB1yw';
+mapboxgl.accessToken = 'token';
 export const config = {
     apiUrl: "http://localhost:7211",
     //Constante de la tabla
