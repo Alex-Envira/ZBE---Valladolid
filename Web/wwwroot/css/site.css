@@ -1,0 +1,238 @@
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+    box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+    position: relative;
+    min-height: 100%;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    zoom: 75%
+}
+
+#map {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 100%;
+    zoom: 140%;
+    z-index: 0;
+}
+
+.form-overlay {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    font-size: 18px;
+    background: rgba(255, 255, 255);
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+    z-index: 1;
+}
+
+.form-overlay-2 {
+    position: absolute;
+    top: 10px;
+    right: 480px;
+    font-size: 18px;
+    background: rgba(255, 255, 255);
+    padding: 10px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+    z-index: 1;
+}
+
+.form-check-input{
+    position: relative;
+    top: 40px;
+}
+
+.form-check-label {
+    position: relative;
+    top: 40px;
+}
+
+#medidasDrop {
+    position: relative;
+    left: 25px;
+}
+
+#checkMediaRuta {
+    position: relative;
+    top: 40px;
+}
+
+.form_fechas {
+    position: relative;
+    left: 25px;
+}
+
+.form-text-label {
+    position: relative;
+    margin-left: 25px;
+    margin-top: 5px;
+}
+
+.input-group-text {
+    position: relative;
+    width: 158px;
+    margin-left: 25px
+}
+
+#btnCrear {
+    position: relative;
+    left: 15px;
+    width: 40%;
+    height: 10%;
+    margin: 10px;
+}
+
+#btnGuardar {
+    position: relative;
+    width: 30%;
+    left: 15px;
+    bottom: 10px;
+    margin: 10px;
+}
+#btnBorrar {
+    position: relative;    
+    width: 40%;
+    height: 10%;
+    margin: 10px;
+}
+#btnCsv {
+    position: relative;
+    left: 15px;
+    width: 40%;
+    height: 10%;
+    margin: 10px;
+}
+#btnFiltrar {
+    position: relative;
+    left: 15px;
+    width: 40%;
+    height: 10%;
+    margin: 10px;
+}
+.all-legends {
+    position: relative;
+    background: rgba(255, 255, 255, 0.9);
+    padding: 10px 15px;
+    font-size: 16px;
+    z-index: 1;
+    max-width: 380px;
+}
+
+    .all-legends .row {
+        display: flex;
+        flex-wrap: nowrap;
+        gap: 10px;
+    }
+
+    .all-legends .col {
+        flex: 1;
+        min-width: 0;
+    }
+
+.map-legend1,
+.map-legend2 {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.legend-circle {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    margin-right: 8px;
+    flex-shrink: 0;
+}
+
+.map-legend1 div,
+.map-legend2 div {
+    display: flex;
+    align-items: center;
+    white-space: nowrap;
+    font-size: 0.95em;
+    line-height: 1.2;
+}
+
+.form-max {
+    position: relative;
+    background: rgba(255, 255, 255, 0.9);
+    padding: 10px 15px;
+    font-size: 18px;
+    z-index: 1;
+}
+
+.form-graph {
+    position: relative;
+    font-size: 16px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+    background: rgba(255, 255, 255, 0.9);
+    z-index: 2;
+}
+
+.loader-back {
+    background-color: rgb(200 197 192 / 75%);
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    width: 100%;
+    height: 100%;
+    z-index: 998;
+}
+
+.loader {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 45px;
+    aspect-ratio: 1;
+    --c: no-repeat linear-gradient(#000 0 0);
+    background: var(--c) 0 0, var(--c) 0 100%, var(--c) 50% 0, var(--c) 50% 100%, var(--c) 100% 0, var(--c) 100% 100%;
+    animation: l12 1s infinite;
+    z-index: 999;
+}
+
+@keyframes l12 {
+    0%,100% {
+        background-size: 20% 50%
+    }
+
+    16.67% {
+        background-size: 20% 30%, 20% 30%, 20% 50%, 20% 50%, 20% 50%, 20% 50%
+    }
+
+    33.33% {
+        background-size: 20% 30%, 20% 30%, 20% 30%, 20% 30%, 20% 50%, 20% 50%
+    }
+
+    50% {
+        background-size: 20% 30%, 20% 30%, 20% 30%, 20% 30%, 20% 30%, 20% 30%
+    }
+
+    66.67% {
+        background-size: 20% 50%, 20% 50%, 20% 30%, 20% 30%, 20% 30%, 20% 30%
+    }
+
+    83.33% {
+        background-size: 20% 50%, 20% 50%, 20% 50%, 20% 50%, 20% 30%, 20% 30%
+    }
+}
+
+.logo {
+    position: fixed;
+    bottom: 50px;
+    left: 10px;
+    opacity: 0.50;
+    width: 150px;
+    z-index: 997;
+}

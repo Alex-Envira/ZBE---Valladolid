@@ -1,0 +1,6 @@
+@ApiDatos_HostAddress = http://localhost:5194
+
+GET {{ApiDatos_HostAddress}}/api/Data/
+Accept: application/json
+
+###

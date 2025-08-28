@@ -1,0 +1,218 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Mapa con puntos</title>
+    <meta name="viewport" content="initial-scale=1,maximum-scale=1,user-scalable=no">
+    <!-- Mapbox -->
+    <script src="https://api.mapbox.com/mapbox-gl-js/v3.3.0/mapbox-gl.js"></script>
+    <link href="https://api.mapbox.com/mapbox-gl-js/v3.3.0/mapbox-gl.css" rel="stylesheet" />
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="/lib/bootstrap/dist/css/bootstrap.min.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/css/site.css" />
+</head>
+    <body>
+        <div id="divSegPOI" class="form-overlay-2" style="display:none;">
+            <div class="d-flex align-items-center gap-2">
+                <label for="visDrop" class="fw-bold mb-0">Segmento/POIs:</label>
+                <select name="vis" id="visDrop" class="form-select w-auto">
+                    <option>No hay opciones</option>
+                </select>
+            </div>
+            <div class="row g-0 justify-content-start align-items-start">
+                <!-- Boton modo crear -->
+                <button id="btnCrear" class="btn btn-primary btn-sm">Crear</button>
+                <!-- Boton borrar -->
+                <button id="btnBorrar" class="btn btn-primary btn-sm">Borrar</button>
+            </div>
+            <div class="row g-0 justify-content-start align-items-start">
+                <label class="form-text-label" for="formVel">
+                    Nombre
+                </label>
+                <!-- TextBox del nombre -->
+                <input type="text" id="formNombre" class="input-group-text btn-sm" disabled>
+                <!-- Boton guardar -->
+                <button id="btnGuardar" class="btn btn-primary btn-sm" disabled>Guardar</button>
+            </div>
+        </div>
+        <!-- Formulario flotante sobre el mapa -->
+        <div class="form-overlay">
+            <div class="form_fechas">
+                <div class="row g-0 justify-content-start align-items-start">
+                    <div class=col-auto>
+                        <!-- DropDown de las muestras -->
+                        <strong>Modo visualización</strong><br/>
+                        <select name="modo" id="modoDrop" class="form-select w-auto">
+                            <option value="puntos">Puntos</option>
+                            <option value="segmentos">Segmentos</option>
+                            <option value="POIs">POIs</option>
+                        </select>
+                    </div>
+                    <div class=col-auto>
+                        <!-- DropDown de las muestras -->
+                        <strong class="form-text-label">Muestras a ver</strong><br />
+                        <select name="medidas" id="medidasDrop" class="form-select w-auto">
+                            <option value="p25">P2.5</option>
+                            <option value="p10">P10</option>
+                            <option value="no2">NO2</option>
+                            <option value="nivson">Nivel Sonoro</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="row g-0 justify-content-start align-items-start">
+                    <div class="col-auto me-4">
+                        <!-- Formulario de las fechas de inicio y final -->
+                        <label for="fechaInicio" class="col-form-label">Fecha de inicio:</label>
+                        <input type="date" id="fechaInicio" class="form-control btn-sm">
+                        <label for="fechaFin" class="col-form-label">Fecha de fin:</label>
+                        <input type="date" id="fechaFin" class="form-control btn-sm">
+                    </div>
+                    <div class=col-auto>
+                        <div>
+                            <!-- CheckBox de la media -->
+                            <input type="checkbox" id="checkMediaRuta" name="MediaRuta" />
+                            <label id="checkMediaRuta" for="checkMediaRuta">
+                                Mostrar media
+                            </label>
+                        </div>
+                        <!-- RadioButton de las fechas -->
+                        <div class="formRangoFechas">
+                            <input class="form-check-input" type="radio" name="rangoFecha" id="RadioHoy" value="Hoy">
+                            <label class="form-check-label" for="RadioHoy">
+                                Hoy
+                            </label>
+                        </div>
+                        <div class="formRangoFechas">
+                            <input class="form-check-input" type="radio" name="rangoFecha" id="RadioSemana" value="Semana">
+                            <label class="form-check-label" for="RadioSemana">
+                                Últimos 7 días
+                            </label>
+                        </div>
+                        <div class="formRangoFechas">
+                            <input class="form-check-input" type="radio" name="rangoFecha" id="RadioMes" value="Mes">
+                            <label class="form-check-label" for="RadioMes">
+                                Últimos 30 días
+                            </label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row g-0 justify-content-start align-items-start">
+                <div class="col-auto">
+                    <label class="form-text-label" for="formVel">
+                        Min. Velocidad
+                    </label>
+                    <!-- TextBox de Velocidad -->
+                    <input type="text" id="formVelMin" class="input-group-text btn-sm">
+                    <label class="form-text-label" for="formValor">
+                        Min. Valor
+                    </label>
+                    <!-- TextBox de valor -->
+                    <input type="text" id="formValorMin" class="input-group-text btn-sm">
+                </div>
+                <div class="col-auto">
+                    <label class="form-text-label" for="formVel">
+                        Max. Velocidad
+                    </label>
+                    <!-- TextBox de Velocidad -->
+                    <input type="text" id="formVelMax" class="input-group-text btn-sm">
+                    <label class="form-text-label" for="formValor">
+                        Max. Valor
+                    </label>
+                    <!-- TextBox de valor -->
+                    <input type="text" id="formValorMax" class="input-group-text btn-sm">
+                </div>
+            </div>
+            <div class="d-flex align-items-center mt-2">
+                <!-- Boton de Filtrado -->
+                <button id="btnFiltrar" class="btn btn-primary btn-sm">Filtrar</button>
+                <!-- Boton de Descarga -->
+                <button id="btnCsv" class="btn btn-primary btn-sm">Descargar</button>
+            </div>
+            <!-- Leyenda del mapa -->
+            <div class="all-legends">
+                <div class="row row-cols-1 row-cols-md-2">
+                    <div class="col">
+                        <div class="map-legend1">
+                            <strong>Leyenda</strong>
+                            <div><span class="legend-circle" style="background-color: #0000ff;"></span> Borde ZBE</div>
+                            <div><span id="leyenda-1" class="legend-circle" style="background-color: #00FFFF;"></span> Valor &lt; 10 ug/m^3</div>
+                            <div><span id="leyenda-2" class="legend-circle" style="background-color: #00B150;"></span> Valor &lt; 20 ug/m^3</div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="map-legend2">
+                            <div><span id="leyenda-3" class="legend-circle" style="background-color: #FFCD00;"></span> Valor &lt; 25 ug/m^3</div>
+                            <div><span id="leyenda-4" class="legend-circle" style="background-color: #FF3200;"></span> Valor &lt; 50 ug/m^3</div>
+                            <div><span id="leyenda-5" class="legend-circle" style="background-color: #9B0000;"></span> Valor &lt; 75 ug/m^3</div>
+                            <div><span id="leyenda-6" class="legend-circle" style="background-color: #9B00FF;"></span> Valor ≥ 75 ug/m^3</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Máximos y mínimos -->
+            <div class="form-max">
+                <table class="table">
+                    <thead>
+                        <tr>
+                            <th scope="col">Máximo</th>
+                            <th scope="col">Velocidad</th>
+                            <th scope="col">Día</th>
+                            <th scope="col">Hora</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td id="ValueMax"></td>
+                            <td id="VelMax"></td>
+                            <td id="DiaMax"></td>
+                            <td id="HoraMax"></td>
+                        </tr>
+                    </tbody>
+                </table>
+                <table class="table">
+                    <thead>
+                        <tr>
+                            <th scope="col">Mínimo</th>
+                            <th scope="col">Velocidad</th>
+                            <th scope="col">Día</th>
+                            <th scope="col">Hora</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td id="ValueMin"></td>
+                            <td id="VelMin"></td>
+                            <td id="DiaMin"></td>
+                            <td id="HoraMin"></td>
+                        </tr>
+                    </tbody>
+                </table>
+                <!-- Display de la media -->
+                <div id="valorLinea" style="display:none;"></div>
+            </div>
+            <!-- Graficas -->
+            <div id="graph-form" class="form-graph">
+                <div class="col">
+                    <div>
+                        <img id="LineGraph">
+                    </div>
+                    <div>
+                        <img id="StackGraph">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Mapa -->
+        <div id="map"></div>
+        <a href="https://envira.es">
+            <img class="logo" src="/images/logo_ENVIRA_po.png" />
+        </a>
+        <div id="loaderback" class="loader-back" style="display:none;"></div>
+        <div id="loader" class="loader" style="display:none;"></div>
+        <!-- JS -->
+        <script type="module" src="/js/main.js"></script>
+        <script src="/lib/bootstrap/dist/js/bootstrap.bundle.js"></script>
+    </body>
+</html>

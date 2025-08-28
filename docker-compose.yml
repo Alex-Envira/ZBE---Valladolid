@@ -1,0 +1,21 @@
+version: '3.8'
+
+services:
+  apidatos:
+    build:
+      context: .
+      dockerfile: ./ApiDatos/Dockerfile.api
+    ports:
+      - "7211:7211"
+    environment:
+      - ASPNETCORE_URLS=http://+:7211
+      - ConnectionStrings__DefaultConnection=${DB_CONNECTION}
+
+  web:
+    build:
+      context: .
+      dockerfile: ./Web/Dockerfile.web
+    ports:
+      - "7091:7091"
+    environment:
+      - ASPNETCORE_URLS=http://+:7091

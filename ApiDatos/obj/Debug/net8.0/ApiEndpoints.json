@@ -1,0 +1,646 @@
+[
+  {
+    "ContainingType": "ApiDatos.Controllers.CsvController",
+    "Method": "GetCsvPoi",
+    "RelativePath": "api/Csv/pois",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "nombre",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "inicio",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      },
+      {
+        "Name": "fin",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      },
+      {
+        "Name": "minVe",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "maxVe",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ApiDatos.Controllers.CsvController",
+    "Method": "GetCsvPuntos",
+    "RelativePath": "api/Csv/puntos",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "nombre",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "inicio",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      },
+      {
+        "Name": "fin",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      },
+      {
+        "Name": "minVe",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "maxVe",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ApiDatos.Controllers.CsvController",
+    "Method": "GetCsvSegmentos",
+    "RelativePath": "api/Csv/segmentos",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "nombre",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "inicio",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      },
+      {
+        "Name": "fin",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      },
+      {
+        "Name": "minVe",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "maxVe",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ApiDatos.Controllers.DataController",
+    "Method": "Get",
+    "RelativePath": "api/Data/{tabla}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "tabla",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "inicio",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      },
+      {
+        "Name": "fin",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      },
+      {
+        "Name": "minVa",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "maxVa",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "minVe",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "maxVe",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ApiDatos.Controllers.DataController",
+    "Method": "GetMax",
+    "RelativePath": "api/Data/{tabla}/Max",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "tabla",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "inicio",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      },
+      {
+        "Name": "fin",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      },
+      {
+        "Name": "minVa",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "maxVa",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "minVe",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "maxVe",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ApiDatos.Controllers.DataController",
+    "Method": "GetPunto",
+    "RelativePath": "api/Data/{tabla}/punto",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "tabla",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "lng",
+        "Type": "System.Double",
+        "IsRequired": false
+      },
+      {
+        "Name": "lati",
+        "Type": "System.Double",
+        "IsRequired": false
+      },
+      {
+        "Name": "minVa",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "maxVa",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "minVe",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "maxVe",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ApiDatos.Controllers.GraficaController",
+    "Method": "Get",
+    "RelativePath": "api/Grafica/{tabla}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "tabla",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "inicio",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      },
+      {
+        "Name": "fin",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ApiDatos.Controllers.GraficaController",
+    "Method": "GetStack",
+    "RelativePath": "api/Grafica/{tabla}/Stack",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "tabla",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "inicio",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      },
+      {
+        "Name": "fin",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ApiDatos.Controllers.GraficaPOIController",
+    "Method": "GetStack",
+    "RelativePath": "api/GraficaPOI/{tabla}/Stack",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "tabla",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "nombre",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "inicio",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      },
+      {
+        "Name": "fin",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ApiDatos.Controllers.GraficaSegController",
+    "Method": "GetStack",
+    "RelativePath": "api/GraficaSeg/{tabla}/Stack",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "tabla",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "nombre",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "inicio",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      },
+      {
+        "Name": "fin",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ApiDatos.Controllers.InteresController",
+    "Method": "GetAll",
+    "RelativePath": "api/Interes",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "opcion",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ApiDatos.Controllers.PoiController",
+    "Method": "PostPOI",
+    "RelativePath": "api/Poi",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "poi",
+        "Type": "ApiDatos.PoiDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ApiDatos.Controllers.PoiController",
+    "Method": "DeletePOI",
+    "RelativePath": "api/Poi",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "nombre",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ApiDatos.Controllers.PoiController",
+    "Method": "GetPOI",
+    "RelativePath": "api/Poi/{tabla}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "tabla",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "nombre",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "inicio",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      },
+      {
+        "Name": "fin",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      },
+      {
+        "Name": "minVa",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "maxVa",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "minVe",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "maxVe",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ApiDatos.Controllers.PoiController",
+    "Method": "GetMax",
+    "RelativePath": "api/Poi/{tabla}/Max",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "tabla",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "nombre",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "inicio",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      },
+      {
+        "Name": "fin",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      },
+      {
+        "Name": "minVa",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "maxVa",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "minVe",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "maxVe",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ApiDatos.Controllers.SegmentoController",
+    "Method": "PostSeg",
+    "RelativePath": "api/Segmento",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Seg",
+        "Type": "ApiDatos.SegDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ApiDatos.Controllers.SegmentoController",
+    "Method": "DeletePOI",
+    "RelativePath": "api/Segmento",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "nombre",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ApiDatos.Controllers.SegmentoController",
+    "Method": "GetSeg",
+    "RelativePath": "api/Segmento/{tabla}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "tabla",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "nombre",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "inicio",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      },
+      {
+        "Name": "fin",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      },
+      {
+        "Name": "minVa",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "maxVa",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "minVe",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "maxVe",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ApiDatos.Controllers.SegmentoController",
+    "Method": "GetMax",
+    "RelativePath": "api/Segmento/{tabla}/Max",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "tabla",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "nombre",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "inicio",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      },
+      {
+        "Name": "fin",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      },
+      {
+        "Name": "minVa",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "maxVa",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "minVe",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "maxVe",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
